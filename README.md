@@ -8,6 +8,7 @@ First, add this bucket:
 
 ```bash
 scoop bucket add fnull https://github.com/fnull-org/fnull-scoop
+scoop install fnull
 ```
 
 ## Upgrade
